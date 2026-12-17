@@ -1,0 +1,6 @@
+{
+  "name": "AirDraw AI - Virtual Drawing Board",
+  "description": "Real-time AI-powered air drawing board using computer vision hand tracking with gesture controls, neon glow effects, and multi-layer canvas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
